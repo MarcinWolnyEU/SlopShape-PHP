@@ -45,7 +45,7 @@
         "friendsofphp/php-cs-fixer": "^3.95.27",
         "infection/infection": "^0.35.6",
         "maglnet/composer-require-checker": "^4.20",
-        "pestphp/pest": "^4.7.8",
+        "pestphp/pest": "^4.7.8 || ^5.0.0",
         "phpstan/phpstan": "^2.2.16",
         "phpstan/phpstan-strict-rules": "^2.0.12",
         "rector/rector": "^2.6.7"
